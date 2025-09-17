@@ -1,0 +1,26 @@
+<puzzle size="10" nom="Spirale croisée">
+    <paire>
+        <point colonne="0" ligne="0" />
+        <point colonne="9" ligne="9" />
+    </paire>
+    <paire>
+        <point colonne="0" ligne="9" />
+        <point colonne="9" ligne="0" />
+    </paire>
+    <paire>
+        <point colonne="2" ligne="2" />
+        <point colonne="7" ligne="7" />
+    </paire>
+    <paire>
+        <point colonne="1" ligne="8" />
+        <point colonne="8" ligne="1" />
+    </paire>
+    <paire>
+        <point colonne="4" ligne="4" />
+        <point colonne="6" ligne="6" />
+    </paire>
+    <paire>
+        <point colonne="3" ligne="7" />
+        <point colonne="7" ligne="3" />
+    </paire>
+</puzzle>

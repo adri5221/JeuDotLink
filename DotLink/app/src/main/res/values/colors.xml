@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="Jouer">#3bca05</color>
+    <color name="Quitter">#f10707</color>
+    <color name="Credit">#e3ee0c</color>
+    <color name="Option">#2196F3</color>
+    <color name="transparent">#80000000</color>
+</resources>
